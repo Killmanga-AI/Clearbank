@@ -1,0 +1,54 @@
+### Java / Maven / Gradle
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+### Spring Boot / IDEs
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse / Spring Tools
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+### Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+### Temporary files
+*.tmp
+*.swp
+*.swo
+*~
